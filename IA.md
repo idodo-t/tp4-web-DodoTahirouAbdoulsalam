@@ -1,6 +1,5 @@
 ﻿Utilisation de l'IA dans le TP 4 - Application Web  
-Assistant utilisé : Claude (Anthropic). J'ai repris mon application du TP 2. La nouvelle classe LlmClient a été écrite par l'IA.  
-  
+Assistant utilisé : Claude (Anthropic). J'ai repris mon application du TP 2. 
 Utilisation : Classe LlmClient, pom.xml et déploiement sur Payara  
 Problème rencontré : Ajouter le RAG sur 2 PDF à mon chat, puis une erreur OutOfMemoryError sur Payara.  
 Raison de l'utilisation de l'IA : Je voulais intégrer le routage et la transformation de requête, et l'application ne s'affichait pas.  
